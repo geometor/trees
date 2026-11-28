@@ -1,0 +1,69 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "trees",
+    "repo_name": "trees",
+    "title": "Constructive Dependency Trees",
+    "base_url": "https://geometor.github.io/trees",
+    "github_url": "https://github.com/geometor/trees",
+    "emblem": "https://geometor.github.io/trees/_static/medallion.svg"
+  },
+  "cards": {
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Constructive Dependency Trees",
+      "url": "https://geometor.github.io/trees/",
+      "description": "geometor/trees is the graph-drawing and lineage engine of the interconnected GEOMETOR semantic digital archive. It studies monotone planar layout algorithms and parent-child dependency trees, mapping balanced parenthesis sequences onto…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/trees/_static/medallion.svg",
+      "image": "https://geometor.github.io/trees/_static/medallion.svg",
+      "image_alt": "Constructive Dependency Trees Medallion"
+    },
+    "sources/evangelidakis-monotone-thesis": {
+      "id": "sources/evangelidakis-monotone-thesis",
+      "docname": "sources/evangelidakis-monotone-thesis",
+      "type": "source_record",
+      "title": "Implementation and Experimental Evaluation of Monotone Drawing Algorithms",
+      "url": "https://geometor.github.io/trees/sources/evangelidakis-monotone-thesis.html",
+      "description": "60-page NTUA diploma thesis informing monotone tree drawing algorithms.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/trees/_static/medallion.svg",
+      "image_alt": "Implementation and Experimental Evaluation of Monotone Drawing Algorithms",
+      "facets": {
+        "author": "Leandros Evangelidakis",
+        "year": "2018",
+        "year_sort": 2018,
+        "year_display": "2018",
+        "era": "Academic Thesis",
+        "site_url": "https://geometor.github.io/trees/",
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "source-evangelidakis-monotone-thesis"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/trees/sources/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/trees/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    }
+  },
+  "labels": {
+    "source-evangelidakis-monotone-thesis": "sources/evangelidakis-monotone-thesis",
+    "sources": "sources/index"
+  }
+}
